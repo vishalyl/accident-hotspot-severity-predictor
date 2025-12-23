@@ -1,0 +1,7 @@
+{
+  "name": "Accident Hotspot & Severity Predictor",
+  "description": "An AI-powered dashboard for analyzing road accidents, predicting severity using Gemini, and identifying spatial hotspots on interactive maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
